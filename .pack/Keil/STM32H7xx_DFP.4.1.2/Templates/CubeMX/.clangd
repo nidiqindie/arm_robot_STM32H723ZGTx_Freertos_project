@@ -1,0 +1,4 @@
+CompileFlags:
+  CompilationDatabase: >-
+    e:\the_all_project\mcu_code\stm32_project\eide_stm32\stm32H723\arm_robot_STM32H723ZGTx_Freertos_project\.pack\Keil\STM32H7xx_DFP.4.1.2\Templates\CubeMX\out\CubeMX\STM32H7\Debug
+  Add: []

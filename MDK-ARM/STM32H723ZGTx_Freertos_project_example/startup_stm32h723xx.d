@@ -1,0 +1,1 @@
+stm32h723zgtx_freertos_project_example\startup_stm32h723xx.o: startup_stm32h723xx.s
