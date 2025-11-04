@@ -25,7 +25,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-#include "usart.h" // ćˇťĺ ä¸˛ĺŁĺ¤´ćäť?
+#include "uart_task.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -62,7 +62,6 @@ const osThreadAttr_t defaultTask_attributes = {
 
 /* Private function prototypes -----------------------------------------------*/
 /* USER CODE BEGIN FunctionPrototypes */
-void UartTask(void *argument);
 /* USER CODE END FunctionPrototypes */
 
 void StartDefaultTask(void *argument);
@@ -129,16 +128,16 @@ void StartDefaultTask(void *argument)
 
 /* Private application code --------------------------------------------------*/
 /* USER CODE BEGIN Application */
-void UartTask(void *argument)
-{
-    /* 发送的信息 */
-    char msg[] = "Hello from UART2!\r\n";
-    for (;;) {
-        /* 调用程序轮询式发送信息*/
-        HAL_UART_Transmit(&huart2, (uint8_t *)msg, strlen(msg), 100);
-        /* 调用os级延时 */
-        osDelay(1000);
-    }
+// void UartTask(void *argument)
+// {
+//     /* 发送的信息 */
+//     char msg[] = "Hello from UART2!\r\n";
+//     for (;;) {
+//         /* 调用程序轮询式发送信息*/
+//         HAL_UART_Transmit(&huart2, (uint8_t *)msg, strlen(msg), 100);
+//         /* 调用os级延时 */
+//         osDelay(1000);
+//     }
     
-}
+// }
 /* USER CODE END Application */
